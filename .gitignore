@@ -1,0 +1,11 @@
+# Données téléchargées (MNIST)
+data/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
